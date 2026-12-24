@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "To cite Carved Neuralese, please use the metadata below. License terms are in LICENSE."
+type: dataset
+title: "Carved Neuralese"
+version: "1.0"
+date-released: 2026-12-24
+authors:
+  - family-names: Moniz
+    given-names: Michael S.
+    affiliation: SupoSystem
+    orcid: "https://orcid.org/0009-0002-7869-5183"
+repository-code: "https://github.com/mikesupo/carved-neuralese"
+url: "https://suposystem.ai/cavescript/carved-neuralese/"
+license: CC-BY-4.0
+abstract: >-
+  Internal activations from the Pythia-14M language model written in CaveScript32 sign pairs,
+  with their key, decoder, capture code and a controlled test of whether a reader can tell
+  what kind of prompt an inscription came from. Code is under the MIT License.
+keywords: [CaveScript32, neuralese, language model activations, Pythia, encoding]
+references:
+  - type: dataset
+    title: "CaveScript32 Sign Drawings"
+    authors:
+      - family-names: Moniz
+        given-names: Michael S.
+    doi: 10.5281/zenodo.24294061
+  - type: software
+    title: "CaveScript32 UTF-8 reference implementation"
+    authors:
+      - family-names: Moniz
+        given-names: Michael S.
+    doi: 10.5281/zenodo.23875861

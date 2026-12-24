@@ -1,0 +1,11 @@
+__pycache__/
+*.safetensors
+*.f32
+# CN-003 answers stay sealed until the blind readings are finished
+answer-key.json
+sealed-corpus.json
+predictions.json
+blind-predictions-*.json
+grok-answers.json
+cn003.py
+run.py

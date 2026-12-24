@@ -1,0 +1,12 @@
+Carved Neuralese. Copyright (c) 2026 Michael S. Moniz.
+
+Code (every .py file): MIT License. Full text in LICENSES/MIT.txt.
+
+Everything else (inscriptions, receipts, protocol, reader packets, scores,
+images and documentation): Creative Commons Attribution 4.0 International
+(CC BY 4.0). Full text in LICENSES/CC-BY-4.0.txt.
+
+Suggested credit: "Carved Neuralese by Michael S. Moniz, with Claude and Quill."
+
+The model weights are not included. EleutherAI/pythia-14m is published by
+EleutherAI under the Apache License 2.0.
