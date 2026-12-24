@@ -1,0 +1,42 @@
+{
+  "title": "Carved Neuralese: language model activations written in CaveScript32",
+  "version": "1.0",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Moniz, Michael S.",
+      "affiliation": "SupoSystem",
+      "orcid": "0009-0002-7869-5183"
+    }
+  ],
+  "description": "<p>Numbers from inside a small language model, Pythia-14M, written in CaveScript32: 32 signs modeled on Ice Age cave marks. The key travels with the marks, and each inscription decodes to exactly the same bytes. The release holds two inscriptions (CN-001 and CN-002), a controlled reading test (CN-003), the encoder and decoder, the code that captures the numbers from the public model, and tests that need only Python.</p><p>CN-003 asked whether a reader could tell what kind of prompt an inscription came from. A simple reader planned in advance sorted 50 of 80 prompts into the right one of four kinds, against 20 of 80 for shuffled carvings. In exploratory readings, Grok and a logistic regression each reached 74 of 80. The average of the original input word vectors does at least as well (79 of 80), so the test does not show that the carvings hold anything beyond the words that went in.</p><p>These numbers come from an ordinary model that works in words, not from trained neuralese. The test does not recover prompts or thoughts, and readers worked from sign IDs rather than drawings. The work covers one very small model and one set of prompts, and has not been peer reviewed.</p><p>The CN-003 answer key, prompts and saved answers are withheld while blind readings are still possible. Their SHA-256 fingerprints are included.</p><p>Concept, CaveScript32 script, signs and key: Michael S. Moniz. CN-001 and the CN-003 protocol and run: Quill, an Astra model. CN-002, independent checks and tools: Claude. Fresh reading of CN-003: Grok. The sign categories follow Genevieve von Petzinger's catalogue; CaveScript32 does not claim to recover their original meanings.</p><p>Licenses: MIT for the code; CC BY 4.0 for everything else. Model weights are not included.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "CaveScript32",
+    "neuralese",
+    "language model activations",
+    "Pythia",
+    "encoding",
+    "interpretability"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24294061",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "image-drawing"
+    },
+    {
+      "identifier": "10.5281/zenodo.23875861",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://suposystem.ai/cavescript/carved-neuralese/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
