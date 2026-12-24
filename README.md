@@ -1,5 +1,7 @@
 # Carved Neuralese
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25590199.svg)](https://doi.org/10.5281/zenodo.25590199)
+
 **Numbers from inside a small language model, written in 32 signs modeled on Ice Age cave marks. The key travels with the marks.**
 
 ![CN-001 drawn in CaveScript32: eight rows of eight sign pairs](images/CN-001.png)
@@ -90,6 +92,10 @@ Same words, swapped roles: "the dog chased the cat" against "the cat chased the 
 - **Neon:** attempted the reading with a cut-off file and no way to run code, and said so instead of guessing
 
 The signs are inspired by Genevieve von Petzinger's 32 categories of Ice Age signs and do not claim to recover their original meanings. Drawings: [cavescript32-signs](https://github.com/mikesupo/cavescript32-signs).
+
+## Cite
+
+Moniz, M. S. (2026). *Carved Neuralese: language model activations written in CaveScript32* (Version 1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25590200
 
 ## License
 

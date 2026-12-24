@@ -1,9 +1,14 @@
 cff-version: 1.2.0
 message: "To cite Carved Neuralese, please use the metadata below. License terms are in LICENSE."
 type: dataset
-title: "Carved Neuralese"
+title: "Carved Neuralese: language model activations written in CaveScript32"
 version: "1.0"
 date-released: 2026-12-24
+doi: 10.5281/zenodo.25590200
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25590199
+    description: "Concept DOI covering all archived versions"
 authors:
   - family-names: Moniz
     given-names: Michael S.
